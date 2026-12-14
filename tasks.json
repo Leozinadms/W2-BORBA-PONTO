@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start W2 local server",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\serve.ps1"
+      ],
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "w2-local-server",
+        "pattern": {
+          "regexp": "^READY http://127\\.0\\.0\\.1:8080/$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^Starting W2 local server on port 8080\\.\\.\\.$",
+          "endsPattern": "^READY http://127\\.0\\.0\\.1:8080/$"
+        }
+      }
+    }
+  ]
+}
