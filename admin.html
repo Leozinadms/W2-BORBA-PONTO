@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172B23">
+  <link rel="icon" href="assets/w2-mark.svg" type="image/svg+xml">
+  <title>Painel administrativo — W2 Borba Locadora</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+</head>
+<body class="admin-body">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="admin.html"><span class="brand-mark">W2</span><span>W2 BORBA<br><small>LOCADORA</small></span></a>
+      <p class="sidebar-caption">GESTÃO</p>
+      <nav class="side-nav" aria-label="Navegação principal">
+        <button class="nav-link active" data-view="overview"><span class="nav-icon">▦</span>Visão geral</button>
+        <button class="nav-link" data-view="operators"><span class="nav-icon">♙</span>Operadores</button>
+        <button class="nav-link" data-view="works"><span class="nav-icon">⌂</span>Obras</button>
+        <button class="nav-link" data-view="daily"><span class="nav-icon">▤</span>Registros operacionais</button>
+        <button class="nav-link" data-view="photos"><span class="nav-icon">▧</span>Registros fotográficos</button>
+        <button class="nav-link" data-view="locations"><span class="nav-icon">⌖</span>Localização</button>
+        <button class="nav-link" data-view="reports"><span class="nav-icon">▥</span>Relatórios</button>
+        <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span>Configurações</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <p class="sidebar-caption">SESSÃO</p>
+        <button class="nav-link" id="sign-out"><span class="nav-icon">↪</span>Sair</button>
+      </div>
+    </aside>
+    <main class="main-panel">
+      <header class="topbar">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">☰</button>
+        <div><p class="eyebrow">W2 BORBA LOCADORA</p><h1 id="page-title">Visão geral</h1></div>
+        <div class="topbar-right"><span id="today-label"></span><span class="admin-avatar" aria-hidden="true">W2</span></div>
+      </header>
+      <div id="global-message" class="global-message" role="status" aria-live="polite"></div>
+      <div id="view-container" class="view-container"><div class="loading-panel">Carregando painel seguro…</div></div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
